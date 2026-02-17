@@ -10,7 +10,7 @@ function Hero() {
             One Stop for Insurance & Common Service Center
           </h1>
           <p className="mt-4 text-neutral-700">
-            Netcenter is your trusted partner for insurance advisory and
+            Varun CSC Centre And Aadhar Services is your trusted partner for insurance advisory and
             easy access to government and utility services through our CSC.
           </p>
           <div className="mt-6 flex gap-3">
@@ -24,7 +24,7 @@ function Hero() {
         </div>
         <div className="relative">
           <div className="aspect-[4/3] rounded-xl bg-[var(--brand-brown-light)]/10 border border-[var(--brand-brown-light)] flex items-center justify-center">
-            <span className="text-[var(--brand-brown-dark)] font-medium">Netcenter — White & Brown Theme</span>
+            <span className="text-[var(--brand-brown-dark)] font-medium">Varun CSC Centre And Aadhar Services — White & Brown Theme</span>
           </div>
         </div>
       </div>
@@ -53,7 +53,7 @@ function Services() {
       ]
     },
     {
-      title: 'Netcenter Benefits',
+      title: 'Varun CSC Centre And Aadhar Services Benefits',
       id: 'benefits',
       points: [
         'Trusted, local assistance',
@@ -95,8 +95,13 @@ function Contact() {
             Request Callback
           </button>
         </form>
-        <div className="mt-6 text-sm text-neutral-600">
-          Or call us directly: <span className="font-medium text-[var(--brand-brown-dark)]">+91-XXXXXXXXXX</span>
+        <div className="mt-6 text-sm text-neutral-700 space-y-1">
+          <div>
+            Call us: <a className="font-medium text-[var(--brand-brown-dark)] hover:underline" href="tel:+916300361790">+91 63003 61790</a>
+          </div>
+          <div>
+            Email: <a className="font-medium text-[var(--brand-brown-dark)] hover:underline" href="mailto:Varundigitalseva@gmail.com">Varundigitalseva@gmail.com</a>
+          </div>
         </div>
       </div>
     </section>

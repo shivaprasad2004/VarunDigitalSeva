@@ -32,7 +32,7 @@ function Navbar() {
     <header className="sticky top-0 z-40 bg-white/90 backdrop-blur border-b border-neutral-200">
       <div className="container flex items-center justify-between h-16">
         <Link to="/" className="font-bold text-lg tracking-wide">
-          <span className="text-[var(--brand-brown)]">Net</span>center
+          <span className="text-[var(--brand-brown)]">Varun</span> CSC Centre And Aadhar Services
         </Link>
         <nav className="hidden md:flex gap-6 text-sm">
           <NavLink to="/insurance" className={({isActive}) => isActive ? 'text-[var(--brand-brown)]' : 'hover:text-[var(--brand-brown)]'}>Insurance</NavLink>
@@ -52,12 +52,17 @@ function Footer() {
   return (
     <footer className="border-t border-neutral-200 bg-white">
       <div className="container py-6 text-sm flex flex-col md:flex-row items-center justify-between gap-3">
-        <p className="text-neutral-600">© {new Date().getFullYear()} Netcenter. All rights reserved.</p>
+        <p className="text-neutral-600">© {new Date().getFullYear()} Varun CSC Centre And Aadhar Services. All rights reserved.</p>
         <div className="flex gap-4">
           <NavLink to="/insurance" className="hover:text-[var(--brand-brown)]">Insurance</NavLink>
           <NavLink to="/government" className="hover:text-[var(--brand-brown)]">Government</NavLink>
           <NavLink to="/meeseva" className="hover:text-[var(--brand-brown)]">MeeSeva</NavLink>
           <a href="#contact" className="hover:text-[var(--brand-brown)]">Contact</a>
+        </div>
+        <div className="text-neutral-600">
+          <a className="hover:text-[var(--brand-brown)]" href="tel:+916300361790">+91 63003 61790</a>
+          <span className="mx-2">·</span>
+          <a className="hover:text-[var(--brand-brown)]" href="mailto:Varundigitalseva@gmail.com">Varundigitalseva@gmail.com</a>
         </div>
       </div>
     </footer>
