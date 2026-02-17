@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Theme helpers */
+:root {
+  --brand-brown: #6B4F4F;
+  --brand-brown-dark: #4E3A3A;
+  --brand-brown-light: #A07C7C;
+}
+
+.section {
+  @apply py-16 md:py-24;
+}
+
+.container {
+  @apply max-w-7xl mx-auto px-4;
+}
